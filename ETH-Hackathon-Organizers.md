@@ -1,0 +1,1 @@
+## A list of local hackathons and their organizers
