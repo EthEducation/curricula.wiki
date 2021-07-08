@@ -1,4 +1,4 @@
-## devshops are groups of devs that work on commercial and impact projects
+## A list of devshops in the ecosystem
 
 e.g. 
 Raidguild
