@@ -1,1 +1,1 @@
-# Links to intro to Ethereum lectures & slide decks
+## Links to intro to Ethereum lectures & slide decks
