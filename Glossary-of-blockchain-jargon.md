@@ -4,6 +4,8 @@ P2P _
 
 Central Index Server (Napster) _
 
+Distributed Query Approach _
+
 Torrent _
 
 Blockchain _
